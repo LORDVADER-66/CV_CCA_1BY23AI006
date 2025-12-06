@@ -1,4 +1,4 @@
-# Computer Vision CCA README details
+# Computer Vision CCA 
 
 - Name: Abhinav Singh
 - USN: 1BY23AI006
